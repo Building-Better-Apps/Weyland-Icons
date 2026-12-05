@@ -1,7 +1,5 @@
 # Weyland Icons
 
-![Weyland Icons](images/banner.png)
-
 Bright, futuristic **file and folder icons** for VS Code. Glass-style gradient folders with bold glyphs and file tags with readable labels, drawn pixel-aligned for the real 16px explorer size.
 
 ![Explorer, dark theme](images/explorer-dark.png)
