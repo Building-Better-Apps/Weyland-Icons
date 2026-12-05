@@ -1,0 +1,66 @@
+{
+  "name": "weyland-icons",
+  "displayName": "Weyland Icons",
+  "description": "Bright futuristic file & folder icons drawn for 16px. Smart folders for auth, api, hooks, react, redux, zod, docker, backend/frontend structures and 125+ categories; 3500+ file names, 3800+ extensions.",
+  "version": "0.7.3",
+  "publisher": "WeylandYurii",
+  "license": "MIT",
+  "author": {
+    "name": "Weyland Yurii"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "icons",
+    "icon theme",
+    "file icons",
+    "folder icons",
+    "file icon theme",
+    "material",
+    "neon",
+    "glass",
+    "futuristic",
+    "colorful",
+    "typescript",
+    "javascript",
+    "react",
+    "node",
+    "nodejs",
+    "express",
+    "backend",
+    "frontend",
+    "fullstack",
+    "python",
+    "docker",
+    "vite",
+    "redux",
+    "zod"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0B1020",
+    "theme": "dark"
+  },
+  "pricing": "Free",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Building-Better-Apps/weyland-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Building-Better-Apps/weyland-icons/issues"
+  },
+  "homepage": "https://github.com/Building-Better-Apps/weyland-icons#readme",
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "weyland-icons",
+        "label": "Weyland Icons",
+        "path": "./theme/glass.json"
+      }
+    ]
+  }
+}

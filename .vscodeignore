@@ -1,0 +1,7 @@
+.vscode/**
+**/*.map
+themes-ref/**
+theme/weyland-icons-theme.json
+images/**
+generator/**
+.github/**
