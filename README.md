@@ -1,6 +1,8 @@
 # Weyland Icons
 
-![Weyland Icons](images/banner.png)
+<p align="center">
+	<img src="images/banner.png" alt="Weyland Icons" width="60%">
+</p>
 
 Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×16 cell: no empty padding, nothing tiny next to something big.
 
