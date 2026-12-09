@@ -1,12 +1,14 @@
 # Weyland Icons
 
 <p align="center">
-	<img src="images/banner.png" alt="Weyland Icons" width="60%">
+	<img src="images/banner.png" alt="Weyland Icons" width="40%">
 </p>
 
 Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×16 cell: no empty padding, nothing tiny next to something big.
 
-![Explorer, dark theme](images/explorer-dark.png)
+<p align="center">
+	<img src="images/explorer-dark.png" alt="Explorer, dark theme">
+</p>
 
 ## Why
 
@@ -18,7 +20,9 @@ Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×1
 - **Dark and light themes.** Light themes get darker open-folder icons and high-contrast variants of pale icons.
 - About 4100 exact file names, 3800 extensions, 130+ folder categories.
 
-![Explorer, light theme](images/explorer-light.png)
+<p align="center">
+	<img src="images/explorer-light.png" alt="Explorer, light theme">
+</p>
 
 ## Install
 
@@ -31,11 +35,15 @@ VS Code icon themes match folder and file names **exactly** (case-insensitive); 
 
 ## All folder icons (closed and open)
 
-![All folder icons](images/all-folders.png)
+<p align="center">
+	<img src="images/all-folders.png" alt="All folder icons">
+</p>
 
 ## Some file icons
 
-![File icons](images/files.png)
+<p align="center">
+	<img src="images/files.png" alt="File icons">
+</p>
 
 ## Customise or extend
 
