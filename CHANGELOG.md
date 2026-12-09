@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.4
+
+- New icon set. Every icon now fills the whole 16x16 cell (glyphs are cropped to their real bounds, no inner padding).
+- Folders are plain colored glyph icons instead of folder shapes. One base folder icon for unknown names; an open folder changes its colour (lighter on dark themes, darker on light themes).
+- Official logos for files where they exist; HTML5 and CSS3 shields without text, round Sass mark, Go as bold GO letters, Java cup, Lua moon, `.env` key.
+- Roles by name: controller (gear), endpoint (crosshair), route (signpost), api (two-way arrows), types, layout, card, favorites; `main-layout`, `mainLayout`, `main_layout` and similar variants.
+- Language files (`.py`, `.go`, `.rs`, ...) always show the language logo.
+- Dedicated light-theme variants for open folders and low-contrast icons.
+- Smaller theme file (about 0.9 MB, 33k rules) for fast loading.
+- Logo, banner, publisher and repository unchanged.
+
 ## 0.7.3
 
 - Extension icon and README banner replaced with the final Weyland Icons artwork. Publisher and repository set (WeylandYurii, Building-Better-Apps/weyland-icons).

@@ -1,8 +1,27 @@
 # Third-party notices
 
+Brand logos are trademarks of their respective owners. They are used only to identify the file types and technologies they belong to; this extension is not affiliated with or endorsed by any of them.
+
+| Source | License | Used for |
+|---|---|---|
+| [Simple Icons](https://simpleicons.org) | CC0 1.0 | single-colour brand marks (Sass, Next.js, Astro, Prisma, Firebase, PostCSS, Turborepo ...) and folder logos |
+| [SVG Logos](https://github.com/gilbarbara/logos) (via Iconify) | CC0 1.0 | coloured original logos (TypeScript, React, Vue, Python, Docker, npm ...) |
+| [Devicon](https://devicon.dev) (via Iconify) | MIT | HTML5 and CSS3 shields |
+| [Lucide](https://lucide.dev) | ISC | generic glyphs (key, gear, crosshair, layout ...) |
+| [Inter](https://github.com/rsms/inter) ExtraBold | SIL OFL 1.1 | letter outlines for "GO" and "C#" (shapes only, no font file shipped) |
+
+### Lucide (ISC)
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022. Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+### Devicon (MIT)
+Copyright (c) 2015 konpa and Devicon contributors. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, subject to the copyright notice and this permission notice being included in all copies.
+
+---
+
+
 ## Inter (typeface outlines used for text badges)
 
-The letters inside icons (JS, TS, PY, CSS ...) are vector outlines taken from the Inter ExtraBold typeface,
+The letters "GO" and "C#" are vector outlines taken from the Inter ExtraBold typeface,
 Copyright 2016-2023 The Inter Project Authors (https://github.com/rsms/inter), licensed under the SIL Open Font License 1.1.
 No font file is shipped, only the shapes of individual letters drawn as SVG paths.
 

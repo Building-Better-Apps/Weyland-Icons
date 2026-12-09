@@ -1,8 +1,7 @@
-# Generator
+# Generator (reference)
 
-Builds the extension from data files. Needs Node 18+.
+Python scripts that produced the icons and the theme JSON.
 
-    node build.mjs ..            # writes icons/, theme/, package.json, README.md ... into the repo root (it wipes the target folder first!)
+    python3 -I build.py <outDir>      # needs Playwright (Chromium), Pillow and the npm packages simple-icons, @iconify-json/{logos,lucide,devicon}
 
-Run it into an empty temp folder (`node build.mjs /tmp/out`) and copy the result over, or just edit data/folders.mjs and data/files.mjs.
-Edit meta.json (publisher, author, GitHub user/repo) before building.
+`build.py` and `maps.py` contain absolute paths of the author's workspace (/home/claude/work/...), the input name lists (files.json, folders.json) are not included. Adjust the paths before running. `audit.py` and `fillmeasure.py` are the checks used before release.

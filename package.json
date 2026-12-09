@@ -1,8 +1,8 @@
 {
   "name": "weyland-icons",
   "displayName": "Weyland Icons",
-  "description": "Bright futuristic file & folder icons drawn for 16px. Smart folders for auth, api, hooks, react, redux, zod, docker, backend/frontend structures and 125+ categories; 3500+ file names, 3800+ extensions.",
-  "version": "0.7.3",
+  "description": "Colorful file & folder icons that fill the whole 16px: official logos and big glyphs for files, folders as colored glyph icons that change colour when opened. 130+ folder categories, 360+ file types, light and dark.",
+  "version": "0.7.4",
   "publisher": "WeylandYurii",
   "license": "MIT",
   "author": {
@@ -21,9 +21,6 @@
     "folder icons",
     "file icon theme",
     "material",
-    "neon",
-    "glass",
-    "futuristic",
     "colorful",
     "typescript",
     "javascript",
@@ -38,7 +35,10 @@
     "docker",
     "vite",
     "redux",
-    "zod"
+    "zod",
+    "glyph",
+    "flat",
+    "layout"
   ],
   "icon": "icon.png",
   "galleryBanner": {
@@ -59,7 +59,7 @@
       {
         "id": "weyland-icons",
         "label": "Weyland Icons",
-        "path": "./theme/glass.json"
+        "path": "./themes/weyland-glyph-icon-theme.json"
       }
     ]
   }
