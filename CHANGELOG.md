@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.2
+
+- README updated (layout of the preview images, folder colour legend).
+
 ## 0.9.0
 
 - Only two themes are kept: **Weyland Icons** (glyph folders) and **Weyland Icons — Folders: Solid** (filled folders that open and close).
