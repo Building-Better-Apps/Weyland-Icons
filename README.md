@@ -2,7 +2,6 @@
 
 Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×16 cell: no empty padding, nothing tiny next to something big.
 
-<p align="center"><img src="images/explorer-dark.png" alt="Explorer, dark theme" width="90%"></p>
 
 ## Why
 
@@ -14,7 +13,6 @@ Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×1
 - **Dark and light themes.** Light themes get darker open-folder icons and high-contrast variants of pale icons.
 - About 4100 exact file names, 3800 extensions, 130+ folder categories.
 
-<p align="center"><img src="images/explorer-light.png" alt="Explorer, light theme" width="90%"></p>
 
 ## Two folder styles
 
@@ -25,7 +23,7 @@ The file icons are the same in both; only the folders differ. Pick one in **Pref
 | **Weyland Icons** (default) | plain colored glyphs; one base folder icon for unknown names; an open folder changes its colour |
 | **Weyland Icons — Folders: Solid** | filled colored folder with a white glyph inside; an open folder opens its lid |
 
-<p align="center"><img src="images/explorer-solid.png" alt="Explorer, Solid folders" width="90%"></p>
+<p align="center"><img src="images/explorer-solid.png" alt="Explorer, Solid folders" width="30%"> <img src="images/explorer-light.png" alt="Explorer, light theme" width="30%"> <img src="images/explorer-dark.png" alt="Explorer, dark theme" width="30%"></p>
 
 Folder colours follow the meaning: blue = source and structure, purple = UI and components, pink = visuals and content, orange = network and API, teal = data and storage, red = security and errors, green = tests and quality, slate = config and tooling.
 
