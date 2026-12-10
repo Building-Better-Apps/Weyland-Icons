@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.0
+
+- Only two themes are kept: **Weyland Icons** (glyph folders) and **Weyland Icons — Folders: Solid** (filled folders that open and close).
+- Folder shapes now fill the whole 16x16 cell (smaller tab, bigger glyph); the open folder is no longer smaller than the closed one.
+- Folder colours regrouped by meaning (source, UI, content, network, data, security, tests, config).
+- README images redrawn for the new icons.
+
+## 0.8.0 (not published)
+
+- Experimental: 9 folder-shape themes. Superseded by 0.9.0.
+- File icons are identical in all themes (with light-theme variants for pale icons).
+- Go, C#, Lua and Java folders now read correctly in every style.
+
 ## 0.7.4
 
 - New icon set. Every icon now fills the whole 16x16 cell (glyphs are cropped to their real bounds, no inner padding).

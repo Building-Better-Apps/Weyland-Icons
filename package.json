@@ -1,8 +1,8 @@
 {
   "name": "weyland-icons",
   "displayName": "Weyland Icons",
-  "description": "Colorful file & folder icons that fill the whole 16px: official logos and big glyphs for files, folders as colored glyph icons that change colour when opened. 130+ folder categories, 360+ file types, light and dark.",
-  "version": "0.7.4",
+  "description": "Colorful file & folder icons that fill the whole 16px: official logos and big glyphs for files; choose glyph folders or filled folders with a glyph inside that open and close. 130+ folder categories, 360+ file types, light and dark.",
+  "version": "0.9.0",
   "publisher": "WeylandYurii",
   "license": "MIT",
   "author": {
@@ -15,30 +15,31 @@
     "Themes"
   ],
   "keywords": [
-    "icons",
-    "icon theme",
-    "file icons",
-    "folder icons",
-    "file icon theme",
-    "material",
-    "colorful",
-    "typescript",
-    "javascript",
-    "react",
-    "node",
-    "nodejs",
-    "express",
     "backend",
+    "colorful",
+    "docker",
+    "express",
+    "file icon theme",
+    "file icons",
+    "flat",
+    "folder icons",
     "frontend",
     "fullstack",
-    "python",
-    "docker",
-    "vite",
-    "redux",
-    "zod",
     "glyph",
-    "flat",
-    "layout"
+    "icon theme",
+    "icons",
+    "javascript",
+    "layout",
+    "material",
+    "node",
+    "nodejs",
+    "open folder",
+    "python",
+    "react",
+    "redux",
+    "typescript",
+    "vite",
+    "zod"
   ],
   "icon": "icon.png",
   "galleryBanner": {
@@ -60,6 +61,11 @@
         "id": "weyland-icons",
         "label": "Weyland Icons",
         "path": "./themes/weyland-glyph-icon-theme.json"
+      },
+      {
+        "id": "weyland-folders-solid",
+        "label": "Weyland Icons — Folders: Solid",
+        "path": "./themes/weyland-solid-icon-theme.json"
       }
     ]
   }

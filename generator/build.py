@@ -186,7 +186,7 @@ def file_svg(fid):
     return svg(lucide(gid, C[col], 0, 0, 16, 2.3), opacity=.55 if muted else None)
 
 # ---------------- folders ----------------
-S1 = 'M1 0H5.6L7.2 2.4H15A1 1 0 0 1 16 3.4V15A1 1 0 0 1 15 16H1A1 1 0 0 1 0 15V1A1 1 0 0 1 1 0Z'
+S1 = 'M1 0H5.4L6.8 2H15A1 1 0 0 1 16 3V15A1 1 0 0 1 15 16H1A1 1 0 0 1 0 15V1A1 1 0 0 1 1 0Z'
 S2 = 'M3.5 0H6Q6.7 0 7.2 .6L8 1.8H12.5A3.5 3.5 0 0 1 16 5.3V12.5A3.5 3.5 0 0 1 12.5 16H3.5A3.5 3.5 0 0 1 0 12.5V3.5A3.5 3.5 0 0 1 3.5 0Z'
 S3 = 'M1 2.4H8.6L9.9 0H15A1 1 0 0 1 16 1V15A1 1 0 0 1 15 16H1A1 1 0 0 1 0 15V3.4A1 1 0 0 1 1 2.4Z'
 S4B = 'M0 1A1 1 0 0 1 1 0H5.4L7 1.8H14A1 1 0 0 1 15 2.8V14H0Z'
@@ -194,7 +194,7 @@ S4F = 'M3.4 4.6H16L14.2 15A1 1 0 0 1 13.2 16H1.2A1 1 0 0 1 .2 14.8Z'
 S5B = 'M2 0H14A1 1 0 0 1 15 1V6H1V1A1 1 0 0 1 2 0Z'
 S5F = 'M1 2.8H6L7.5 4.3H15A1 1 0 0 1 16 5.3V15A1 1 0 0 1 15 16H1A1 1 0 0 1 0 15V3.8A1 1 0 0 1 1 2.8Z'
 S6 = 'M1 0H5.6L7.2 2.4H15A1 1 0 0 1 16 3.4V11.2L11.2 16H1A1 1 0 0 1 0 15V1A1 1 0 0 1 1 0Z'
-FLAP = 'M3 4.8H15.2A.8.8 0 0 1 16 5.7L14.4 15.1A1 1 0 0 1 13.4 16H1A1 1 0 0 1 0 15V15Z'
+FLAP = 'M2.4 4.6H15.2A.8.8 0 0 1 16 5.4V15A1 1 0 0 1 15 16H1A1 1 0 0 1 0 15Z'
 LFRONT = 'M0 4.6H16V15A1 1 0 0 1 15 16H1A1 1 0 0 1 0 15Z'
 
 GRP = {}
@@ -219,7 +219,7 @@ def inner(cat, color, x, y, size, sw=2.4):
 def folder_svg(style, cat, opened=False):
     base, acc, muted = colors(cat)
     op = .6 if muted else None
-    if style == 'L':
+    if style == 'W':
         if cat == 'default':
             return svg(lucide('folder-open' if opened else 'folder', '#3F4F73' if opened else '#6B7FA3', 0, 0, 16, 2.4))
         col = BRAND_BASE[cat] if cat in FB else ('#5B6578' if cat.startswith('muted') else GROUP_COLOR[GRP[cat]])
@@ -233,11 +233,11 @@ def folder_svg(style, cat, opened=False):
             return svg(lucide('folder-open' if opened else 'folder', '#B4C0DA' if opened else '#7C8DB5', 0, 0, 16, 2.4))
         return svg(inner(cat, col, 0, 0, 16, 2.6), opacity=op)
     if style == 'K' and opened:
-        return svg(f'<path d="{S1}" fill="{mix(base, .38, BLACK)}"/><path d="{FLAP}" fill="{base}"/>' + inner(cat, '#fff', 3.4, 5.5, 10, 2.6), opacity=op)
+        return svg(f'<path d="{S1}" fill="{mix(base, .38, BLACK)}"/><path d="{FLAP}" fill="{base}"/>' + inner(cat, '#fff', 3.3, 5.0, 10.8, 2.7), opacity=op)
     if opened:
         base = mix(base, .24)
     if style == 'K':
-        return svg(f'<path d="{S1}" fill="{base}"/>' + inner(cat, '#fff', 2.2, 3.7, 11.6, 2.6), opacity=op)
+        return svg(f'<path d="{S1}" fill="{base}"/>' + inner(cat, '#fff', 1.9, 2.9, 12.4, 2.7), opacity=op)
     if style == 'L':
         m = f'<mask id="m"><rect width="16" height="16" fill="#fff"/>{inner(cat, "#000", 2.7, 3.6, 10.6, 2.6)}</mask>'
         return svg(f'<path d="{S2}" fill="{base}" mask="url(#m)"/>', m, op)
@@ -257,7 +257,9 @@ def folder_svg(style, cat, opened=False):
         return svg(f'<path d="{S1}" fill="#A9B3C6"/><path d="{LFRONT}" fill="{front}"/>' + inner(cat, gcol, 3, 5.4, 10, 2.5), opacity=op)
     if style == 'R':
         plate = '#38425B' if opened else '#2A3042'
-        if cat in FB:
+        if cat in ('go', 'csharp', 'lua', 'java'):
+            g = inner(cat, acc, 2.3, 3.4, 11.4, 2.3)
+        elif cat in FB:
             lg = FOLDER_LOGOS.get(cat)
             if lg and not logo_is_dark(lg): g = logo_color(lg, 2.3, 3.4, 11.4)
             else: g = logo_si(FB[cat], acc, 2.3, 3.4, 11.4)
@@ -271,7 +273,7 @@ def folder_svg(style, cat, opened=False):
     if style == 'T':
         return svg(f'<path d="{S6}" fill="{base}"/>' + inner(cat, '#0E1424', 2.4, 3.9, 10, 2.5), opacity=op)
 
-STYLES = {'G': 'Glyph'}
+STYLES = {'G': 'Glyph', 'K': 'Solid'}
 LIGHT_FILES = ['babel', 'editorconfig', 'x_db_duckdb', 'x_diagram_tldraw', 'x_ml_safetensors', 'x_nim', 'next']
 
 # ---------------- write assets ----------------
@@ -288,10 +290,10 @@ for st in STYLES:
         open(f'{OUT}/icons/folders-{st}/{cat}.svg', 'w').write(folder_svg(st, cat, False))
         open(f'{OUT}/icons/folders-{st}/{cat}-open.svg', 'w').write(folder_svg(st, cat, True))
 
-os.makedirs(f'{OUT}/icons/folders-L'); os.makedirs(f'{OUT}/icons/files-light')
+os.makedirs(f'{OUT}/icons/folders-W'); os.makedirs(f'{OUT}/icons/files-light')
 for cat in folder_ids:
-    open(f'{OUT}/icons/folders-L/{cat}.svg', 'w').write(folder_svg('L', cat, False))
-    open(f'{OUT}/icons/folders-L/{cat}-open.svg', 'w').write(folder_svg('L', cat, True))
+    open(f'{OUT}/icons/folders-W/{cat}.svg', 'w').write(folder_svg('W', cat, False))
+    open(f'{OUT}/icons/folders-W/{cat}-open.svg', 'w').write(folder_svg('W', cat, True))
 def darken(s, a=.4):
     return re.sub(r'#([0-9a-fA-F]{6})', lambda m: mix('#' + m.group(1), a, BLACK), s)
 for fid in LIGHT_FILES:
@@ -339,12 +341,13 @@ for st, label in STYLES.items():
              'rootFolder': 'd_default', 'rootFolderExpanded': 'd_default_o',
              'fileExtensions': fext, 'fileNames': fname, 'languageIds': flang,
              'folderNames': fn_closed, 'folderNamesExpanded': fn_open}
-    light = {'file': 'f__default', 'folder': 'd_default_l', 'folderExpanded': 'd_default_o_l', 'rootFolder': 'd_default_l', 'rootFolderExpanded': 'd_default_o_l',
-             'folderNames': {k: v + '_l' for k, v in fn_closed.items()}, 'folderNamesExpanded': {k: v + '_l' for k, v in fn_open.items()},
-             'fileNames': {}, 'fileExtensions': {}, 'languageIds': {}}
-    for cat in folder_ids:
-        defs['d_' + cat + '_l'] = {'iconPath': f'../icons/folders-L/{cat}.svg'}
-        defs['d_' + cat + '_o_l'] = {'iconPath': f'../icons/folders-L/{cat}-open.svg'}
+    light = {'fileNames': {}, 'fileExtensions': {}, 'languageIds': {}}
+    if st == 'G':
+        light.update({'file': 'f__default', 'folder': 'd_default_l', 'folderExpanded': 'd_default_o_l', 'rootFolder': 'd_default_l', 'rootFolderExpanded': 'd_default_o_l',
+                      'folderNames': {k: v + '_l' for k, v in fn_closed.items()}, 'folderNamesExpanded': {k: v + '_l' for k, v in fn_open.items()}})
+        for cat in folder_ids:
+            defs['d_' + cat + '_l'] = {'iconPath': f'../icons/folders-W/{cat}.svg'}
+            defs['d_' + cat + '_o_l'] = {'iconPath': f'../icons/folders-W/{cat}-open.svg'}
     for fid in LIGHT_FILES:
         defs['f_' + fid + '_l'] = {'iconPath': f'../icons/files-light/{fid}.svg'}
         for src, dst in ((fname, 'fileNames'), (fext, 'fileExtensions'), (flang, 'languageIds')):

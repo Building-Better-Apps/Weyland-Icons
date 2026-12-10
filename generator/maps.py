@@ -205,3 +205,15 @@ FGROUP['blue'] += ' layout cards'
 FGROUP['orange'] += ' favorites'
 
 G['editorconfig']=('ruler','slate')
+
+FGROUP = {
+ 'blue':   'src client app main entrypoints core lib lib-new workspace shared shared-new src-code desktop mobile services backend domain home',
+ 'purple': 'components components-new atoms features context hooks state-libs decorators widgets ui layouts layout pages animations ai cards',
+ 'pink':   'styles fonts media assets content forms chat notifications users teams calendar maps products games a11y favorites',
+ 'orange': 'api http fetching events webhooks cors routes middleware controllers jobs mappers mail endpoints',
+ 'teal':   'db models cache repositories storage migrations seeds public archive',
+ 'red':    'auth crypto security helmet identity cookies errors ratelimit',
+ 'green':  'tests validation monitoring logs flags payments',
+ 'slate':  'folders config config-new constants variables devops infra scripts workflows bundlers vscode docs types utils web3 search examples',
+}
+GROUP_COLOR = dict(blue='#3B82F6', purple='#A855F7', pink='#EC4899', orange='#EE8A0E', teal='#0FA896', red='#EF4444', green='#1FB560', slate='#6B7FA3')

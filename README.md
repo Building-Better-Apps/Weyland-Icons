@@ -1,14 +1,10 @@
 # Weyland Icons
 
-<p align="center">
-	<img src="images/banner.png" alt="Weyland Icons" width="40%">
-</p>
+![Weyland Icons](images/banner.png)
 
 Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×16 cell: no empty padding, nothing tiny next to something big.
 
-<p align="center">
-	<img src="images/explorer-dark.png" alt="Explorer, dark theme">
-</p>
+![Explorer, dark theme](images/explorer-dark.png)
 
 ## Why
 
@@ -20,14 +16,25 @@ Colorful **file and folder icons** for VS Code. Every icon fills the whole 16×1
 - **Dark and light themes.** Light themes get darker open-folder icons and high-contrast variants of pale icons.
 - About 4100 exact file names, 3800 extensions, 130+ folder categories.
 
-<p align="center">
-	<img src="images/explorer-light.png" alt="Explorer, light theme">
-</p>
+![Explorer, light theme](images/explorer-light.png)
+
+## Two folder styles
+
+The file icons are the same in both; only the folders differ. Pick one in **Preferences: File Icon Theme** (`Ctrl+K Ctrl+T`):
+
+| Theme | Folders |
+|---|---|
+| **Weyland Icons** (default) | plain colored glyphs; one base folder icon for unknown names; an open folder changes its colour |
+| **Weyland Icons — Folders: Solid** | filled colored folder with a white glyph inside; an open folder opens its lid |
+
+![Explorer, Solid folders](images/explorer-solid.png)
+
+Folder colours follow the meaning: blue = source and structure, purple = UI and components, pink = visuals and content, orange = network and API, teal = data and storage, red = security and errors, green = tests and quality, slate = config and tooling.
 
 ## Install
 
 1. Install the extension.
-2. Press `Ctrl+Shift+P`, run **Preferences: File Icon Theme**, choose **Weyland Icons**.
+2. Press `Ctrl+Shift+P`, run **Preferences: File Icon Theme**, choose **Weyland Icons** or **Weyland Icons — Folders: Solid**.
 
 ## How names are matched
 
@@ -35,15 +42,17 @@ VS Code icon themes match folder and file names **exactly** (case-insensitive); 
 
 ## All folder icons (closed and open)
 
-<p align="center">
-	<img src="images/all-folders.png" alt="All folder icons">
-</p>
+Glyph theme:
+
+![All folder icons](images/all-folders.png)
+
+Solid folders:
+
+![All Solid folder icons](images/all-folders-solid.png)
 
 ## Some file icons
 
-<p align="center">
-	<img src="images/files.png" alt="File icons">
-</p>
+![File icons](images/files.png)
 
 ## Customise or extend
 
